@@ -1,0 +1,43 @@
+# Premium: quien tiene Minecraft original activa /premium una vez y desde entonces entra sin /login.
+# El servidor verifica la cuenta con Mojang en cada entrada, así que nadie más puede usar ese nombre
+# desde una cuenta no original. Los jugadores conservan su UUID offline: no pierden nada.
+
+# Para comprobar en /premium que el nombre es de una cuenta original.
+mojang-perfiles: "https://api.mojang.com/users/profiles/minecraft/{name}"
+
+mensajes:
+  prefijo: "<gradient:#facc15:#f97316><b>Premium</b></gradient> <dark_gray>» "
+  aviso: |-
+    <yellow>Esto es solo para quien tiene <b>Minecraft original</b> con el nombre <white>{jugador}</white>.
+    <gray>Desde ahora entrarás sin /login y nadie podrá usar tu nombre desde una cuenta no original.
+    <gray>Si no tenés Minecraft original, el servidor te va a rechazar una vez y se desactiva solo.
+    <gray>Para seguir, escribí <click:suggest_command:'/premium confirmar'><green><u>/premium confirmar</u></green></click> <gray>(tenés 60 segundos).
+  comprobando: "<gray>Comprobando tu nombre con Mojang..."
+  no-existe: "<red>No existe una cuenta original de Minecraft con tu nombre."
+  mojang-error: "<red>Mojang no responde ahora. Probá de nuevo en unos minutos."
+  ya-activo: "<green>Tu login premium ya está activo. <gray>Para quitarlo: /premium desactivar"
+  no-activo: "<gray>No tenés el login premium activo."
+  desactivado: "<yellow>Login premium desactivado. <gray>Desde ahora entrás con tu contraseña."
+  estado-si: "<green>Login premium activo y verificado."
+  estado-pendiente: "<yellow>Login premium pendiente: volvé a entrar con tu Minecraft original para verificarlo."
+  estado-no: "<gray>Login premium desactivado. <white>/premium</white> para activarlo."
+  auto-login: "<green>Sesión iniciada automáticamente con tu cuenta original."
+  primero-login: "<red>Primero iniciá sesión con /login."
+  bedrock: "<red>El login premium es solo para Minecraft Java."
+  solo-jugadores: "<red>Solo jugadores."
+  sin-permiso: "<red>No tenés permiso."
+  ayuda: "<gray>/premium <white>activar</white> · <white>desactivar</white> · <white>estado</white>"
+  kick-verificar: |-
+    <gradient:#facc15:#f97316><b>Premium</b></gradient>
+
+    <white>Volvé a entrar con tu Minecraft original
+    <white>para terminar de activar el login automático.
+  kick-otro-dueno: |-
+    <red>Este nombre ahora pertenece a otra cuenta de Minecraft.
+    <gray>Hablá con un administrador.
+  admin-ayuda: "<gray>/premium admin <white>lista</white> · <white>quitar <jugador></white> · <white>recargar</white>"
+  admin-lista: "<white>Cuentas premium: <yellow>{n}"
+  admin-linea: "<dark_gray> - <white>{jugador} <gray>({estado}, desde {fecha})"
+  admin-quitado: "<green>Se quitó el login premium de {jugador}."
+  admin-no-esta: "<red>{jugador} no tiene login premium."
+  admin-recargado: "<green>Configuración recargada."

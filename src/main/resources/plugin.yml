@@ -1,0 +1,18 @@
+name: Premium
+version: ${version}
+main: dev.premium.Premium
+api-version: "1.21"
+author: yoezequiel
+description: Login automático para cuentas originales de Minecraft en servidores offline.
+depend: [packetevents]
+softdepend: [SimpleLogin]
+commands:
+  premium:
+    description: Activa o desactiva el login automático premium
+    usage: /premium [activar|confirmar|desactivar|estado]
+    permission: premium.use
+permissions:
+  premium.use:
+    default: true
+  premium.admin:
+    default: op
